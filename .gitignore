@@ -1,5 +1,6 @@
 # Local and generated intermediates
 personal-ip-assets/expression-board-chroma-*.png
+personal-ip-assets/cover-portrait-chroma*.png
 personal-ip-assets/personal-ip-final-delivery-board-v1.png
 
 # Common local noise
@@ -8,4 +9,3 @@ Thumbs.db
 desktop.ini
 __pycache__/
 *.pyc
-

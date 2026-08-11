@@ -1,0 +1,14 @@
+{
+  "mode": "agent-native",
+  "purpose": "oil-cover creator portrait smoke test",
+  "image_tool": "built-in image_gen",
+  "portrait_uploaded_to_image_tool": false,
+  "portrait_composite": "local deterministic alpha composite",
+  "reference_frame": null,
+  "product_logo": null,
+  "outputs": [
+    "../oil-cover-personalization-test_3x4.png",
+    "../oil-cover-personalization-test_4x3.png",
+    "../oil-cover-personalization-test_16x9.png"
+  ]
+}

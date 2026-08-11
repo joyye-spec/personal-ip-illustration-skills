@@ -1,0 +1,8 @@
+{
+  "mode": "local_code_composite",
+  "asset": "E:/Joyye的备份本地文档/skill/personal-ip-assets/cover-portrait.png",
+  "base_image": "E:/Joyye的备份本地文档/skill/assets/oil-cover-personalization-test/oil-cover-personalization-test.oil-cover/4x3.generated-base.png",
+  "output_image": "E:/Joyye的备份本地文档/skill/assets/oil-cover-personalization-test/oil-cover-personalization-test_4x3.png",
+  "canvas": {"width": 1448, "height": 1086},
+  "placement": {"x": 941, "y": 434, "width": 550, "height": 550, "width_ratio": 0.38, "top_ratio": 0.4, "right_ratio": -0.03, "clipped_bottom_px": 0, "clipped_right_px": 43}
+}

@@ -1,0 +1,10 @@
+{
+  "status": "complete",
+  "test_scope": "creator portrait transparency, configuration, safe-area placement, and three-aspect local composite",
+  "creator_portrait": "../../../personal-ip-assets/cover-portrait.png",
+  "final_covers": {
+    "3x4": "../oil-cover-personalization-test_3x4.png",
+    "4x3": "../oil-cover-personalization-test_4x3.png",
+    "16x9": "../oil-cover-personalization-test_16x9.png"
+  }
+}
