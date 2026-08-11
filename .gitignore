@@ -1,0 +1,11 @@
+# Local and generated intermediates
+personal-ip-assets/expression-board-chroma-*.png
+personal-ip-assets/personal-ip-final-delivery-board-v1.png
+
+# Common local noise
+.DS_Store
+Thumbs.db
+desktop.ini
+__pycache__/
+*.pyc
+
